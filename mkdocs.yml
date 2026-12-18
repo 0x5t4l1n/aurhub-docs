@@ -1,0 +1,51 @@
+site_name: AURHub Docs
+site_description: Documentation for AURHub (ArchStore), a security-aware graphical package browser for Arch Linux official repositories and the AUR.
+site_url: https://aurhub.w4nn4d13.in/
+repo_url: https://github.com/0x5t4l1n/AURHub
+repo_name: 0x5t4l1n/AURHub
+edit_uri: https://github.com/0x5t4l1n/aurhub-docs/edit/main/docs/
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: cyan
+      toggle: { icon: material/weather-sunny, name: Switch to light mode }
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: cyan
+      toggle: { icon: material/weather-night, name: Switch to dark mode }
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.instant
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc: { permalink: true }
+  - pymdownx.highlight
+  - pymdownx.superfences
+
+nav:
+  - Home: index.md
+  - Features: features.md
+  - Install:
+      - Native (Arch Linux): install/native.md
+      - Docker: install/docker.md
+      - From source: install/source.md
+  - PKGBUILD scanner: scanner.md
+  - Architecture: architecture.md
+  - API reference: api-reference.md
+  - Security:
+      - Security model: security/index.md
+      - Published advisories: security/advisories.md
+      - Hardening checklist: security/hardening.md
+      - Reporting a vulnerability: security/reporting.md
+  - Contributing: contributing.md
